@@ -1,0 +1,78 @@
+{
+  "user": [
+    {
+      "id": "ca07",
+      "name": "Ram",
+      "email": "ram@gmail.com",
+      "dob": "12/12/1221",
+      "password": "123456",
+      "contact": "123456789",
+      "gender": "Male",
+      "address": "hgvhg",
+      "role": "admin"
+    },
+    {
+      "id": "207f",
+      "name": "Ravi",
+      "email": "ravi@gmail.com",
+      "dob": "25/12/2025",
+      "password": "1234567890",
+      "contact": "1234567890",
+      "gender": "Male",
+      "address": "safadsfa",
+      "role": "user"
+    }
+  ],
+  "courses": [
+    {
+      "id": "5699",
+      "courseName": "",
+      "price": "",
+      "duration": "",
+      "technology": "",
+      "trainerName": ""
+    },
+    {
+      "id": "8763",
+      "courseName": "Java Full Stack",
+      "price": "20000",
+      "duration": "6",
+      "technology": "Java",
+      "trainerName": "Naveen"
+    },
+    {
+      "id": "e09c",
+      "courseName": "Python Full Stack",
+      "price": "20000",
+      "duration": "6",
+      "technology": "Python",
+      "trainerName": "Ravi"
+    }
+  ],
+  "trainers": [
+    {
+      "id": "adc7",
+      "trainerName": "Naveen",
+      "experience": "10",
+      "technologies": "React js",
+      "email": "naveen@gmail.com",
+      "contact": "1234567890"
+    },
+    {
+      "id": "9c88",
+      "trainerName": "Ravi",
+      "experience": "15",
+      "technologies": "Java",
+      "email": "ravi@gmail.com",
+      "contact": "1234567890"
+    },
+    {
+      "id": "7d95",
+      "trainerName": "",
+      "experience": "",
+      "technologies": "",
+      "email": "",
+      "contact": ""
+    }
+  ]
+}
